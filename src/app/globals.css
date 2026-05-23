@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+:root {
+  --background: #FBF9F4;
+  --foreground: #2B2A27;
+  --vintage-muted: #706E64;
+  --vintage-border: #D3CFC9;
+  --vintage-accent: #C2593F;
+  
+  --color-cream: #FBF9F4;
+  --color-sepia: #F4F1EA;
+  --color-ink: #2B2A27;
+  
+  --terracotta: #C2593F;
+  --sage: #607A66;
+  --amber: #D9A05B;
+}
+
+.dark {
+  --background: #1A1A18;
+  --foreground: #F4F1EA;
+  --vintage-muted: #908E84;
+  --vintage-border: #33322E;
+  
+  --color-cream: #1A1A18;
+  --color-sepia: #252522;
+  --color-ink: #F4F1EA;
+}
+
+@theme {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-vintage-muted: var(--vintage-muted);
+  --color-vintage-border: var(--vintage-border);
+  --color-vintage-accent: var(--vintage-accent);
+  
+  --color-cream: var(--color-cream);
+  --color-sepia: var(--color-sepia);
+  --color-ink: var(--color-ink);
+  
+  --color-terracotta: var(--terracotta);
+  --color-sage: var(--sage);
+  --color-amber: var(--amber);
+  
+  --font-serif: var(--font-serif);
+  --font-mono: var(--font-mono);
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
